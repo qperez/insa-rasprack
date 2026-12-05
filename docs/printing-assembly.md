@@ -22,7 +22,50 @@ A backup link for the assembly instructions is available on the Wayback Machine:
 
 Here are some our own photos showing some steps of the assembly process:
 
-### Melting of inserts using a soldering iron
+<figure>
+  <img src="{{ '/assets/img/assembly/inserts_melting.jpg' | relative_url }}" alt="Brass inserts being melted into a vertical post with a soldering iron">
+  <figcaption><em>Figure 1: Brass inserts being melted into a vertical post with a soldering iron.</em></figcaption>
+</figure>
 
-![](/insa-rasprack/assets/img/inserts_melting.jpg)
+<figure>
+  <img src="{{ '/assets/img/assembly/half_rack.jpg' | relative_url }}" alt="Partially assembled rack with the first Raspberry Pi front plate in place">
+  <figcaption><em>Figure 2: Partially assembled rack with the first Raspberry Pi front plate in place.</em></figcaption>
+</figure>
 
+<figure>
+  <img src="{{ '/assets/img/assembly/back_backplate_raspberry.jpg' | relative_url }}" alt="Back of a Raspberry Pi support, with nuts seated in the hexagonal recesses">
+  <figcaption><em>Figure 3: Back of a Raspberry Pi support, with nuts seated in the hexagonal recesses.</em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/assembly/front_backplate_raspberry.jpg' | relative_url }}" alt="Raspberry Pi mounted on its support">
+  <figcaption><em>Figure 4: Raspberry Pi mounted on its support.</em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/assembly/mounted_rack_empty.jpg' | relative_url }}" alt="Assembled rack with the seven numbered front plates, before installing the equipment">
+  <figcaption><em>Figure 6: Assembled rack with the seven numbered front plates, before installing the equipment.</em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/assembly/panel_right_switch.jpg' | relative_url }}" alt="Right side panel fixed to the Ethernet switch">
+  <figcaption><em>Figure 7: Right side panel fixed to the Ethernet switch.</em></figcaption>
+</figure>
+
+## 3) Improvements
+
+### Magnetic mounting system
+
+The Raspberry Pi front plates are held in the rack by magnets: neodymium magnets are placed in the rack and
+steel plates are fixed on the back of each front plate.
+This system makes it easy to rack and unrack each Raspberry Pi.
+
+<figure>
+  <img src="{{ '/assets/img/assembly/neodym_magnet.jpg' | relative_url }}" alt="Neodymium magnets in the rack">
+  <figcaption><em>Neodymium magnets in the rack.</em></figcaption>
+</figure>
+
+<figure>
+  <img src="{{ '/assets/img/assembly/steel_plate_backplate_raspberry.jpg' | relative_url }}" alt="Steel plates on the back of a Raspberry Pi front plate">
+  <figcaption><em>Steel plates on the back of a Raspberry Pi front plate.</em></figcaption>
+</figure>

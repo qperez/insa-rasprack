@@ -24,4 +24,4 @@ The list of the parts needed to be printed are the following:
 | 1        | Top Panel                             | PETG          | [Top Panel](https://makerworld.com/en/models/1294480-lab-rax-10-server-rack-5u#profileId-1325352)       |
 | 1        | Bottom Panel                          | PETG          | [Bottom Panel](https://makerworld.com/en/models/1294480-lab-rax-10-server-rack-5u#profileId-1325352)    |
 
-## Improvements
+
