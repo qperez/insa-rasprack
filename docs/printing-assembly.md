@@ -22,6 +22,13 @@ A backup link for the assembly instructions is available on the Wayback Machine:
 
 Here are some our own photos showing some steps of the assembly process:
 
+<style>
+  figcaption {
+    margin-top: 0.75rem;
+    text-align: center;
+  }
+</style>
+
 <figure>
   <img src="{{ '/assets/img/assembly/inserts_melting.jpg' | relative_url }}" alt="Brass inserts being melted into a vertical post with a soldering iron">
   <figcaption><em>Figure 1: Brass inserts being melted into a vertical post with a soldering iron.</em></figcaption>
@@ -69,3 +76,16 @@ This system makes it easy to rack and unrack each Raspberry Pi.
   <img src="{{ '/assets/img/assembly/steel_plate_backplate_raspberry.jpg' | relative_url }}" alt="Steel plates on the back of a Raspberry Pi front plate">
   <figcaption><em>Steel plates on the back of a Raspberry Pi front plate.</em></figcaption>
 </figure>
+
+### Supervision screen 
+
+To provide a quick and simple overview of the health of the Raspberry Pis,
+we installed an 8.8-inch LCD panel on the left side. It is powered over USB
+and connected via mini-HDMI to the Raspberry Pi that hosts the Beszel monitoring dashboard.
+
+<figure>
+  <img src="{{ '/assets/img/assembly/rasprack_screen.jpg' | relative_url }}" alt="8.8-inch LCD panel on the side of the rack displaying the Beszel monitoring dashboard">
+  <figcaption><em>8.8-inch LCD panel on the left side of the rack, displaying the Beszel monitoring dashboard.</em></figcaption>
+</figure>
+
+The LCD panel is available in the Bill Of Materials section.

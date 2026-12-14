@@ -8,6 +8,9 @@ baseurl: "/insa-rasprack"   # correspond au nom de ton repo
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
 
+# Lien affiché dans le pied de page
+footer_content: '<a href="/insa-rasprack/llms.txt">llms.txt</a>'
+
 # Dossier contenant tes pages de documentation
 collections:
   docs:

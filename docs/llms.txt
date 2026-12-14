@@ -1,0 +1,29 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# INSA Rasprack
+
+> INSA Rasprack is a small, transportable 10-inch (5U), 3D-printed rack of machines designed for teaching Computer Science (DevOps, IoT, Linux systems) at INSA Rennes, France. It is built using open-source plans and hardware.
+
+The rack includes 7 Raspberry Pi 3B+, a Wi-Fi router, a managed VLAN Ethernet switch, a 4-outlet power strip and a 10-port USB hub. The 3D models are based on the "Lab Rax" rack by mklements. An 8.8-inch LCD panel displays a Beszel monitoring dashboard.
+
+## Contributors
+
+- Quentin Perez, Associate Professor (PhD) of Software Engineering at INSA Rennes, France
+- François Pasteau, Research Engineer (PhD) at INSA Rennes, France
+- Thomas Voisin, 3D printing technician, INSA Rennes, France
+
+## Documentation
+
+- [Home]({{ '/' | absolute_url }}): project overview, origin, contributors and acknowledgments
+- [Bill of materials]({{ '/bom/' | absolute_url }}): hardware list with quantities, prices and supplier links
+- [3D Models]({{ '/3d-models/' | absolute_url }}): parts to print, quantities and filament types
+- [Printing and assembly]({{ '/printing-assembly/' | absolute_url }}): 3D printing, assembly photos, magnetic mounting system and supervision screen
+- [Deployment]({{ '/deployment/' | absolute_url }}): Raspberry Pi OS installation with SSH, then deployment with Ansible
+- [Deployment repository](https://github.com/qperez/insa-rasprack-deployment): dedicated repository with the deployment files of the rack
+
+## Optional
+
+- [Lab Rax 10 inch 5U server rack](https://makerworld.com/en/models/1294480-lab-rax-10-server-rack-5u): original 3D models on Makerworld
+- [Lab Rax assembly instructions](https://the-diy-life.com/introducing-lab-rax-a-3d-printable-modular-10-rack-system/): assembly guide on The DIY Life

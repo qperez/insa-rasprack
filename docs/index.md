@@ -26,10 +26,13 @@ INSA Rasprack includes:
 ![Image of the 10 inches rack printed in 3D with a focus on the top of the rack 
 where 7 Raspberry Pi card are stacked vertically](/insa-rasprack/assets/img/front_rack.jpg)
 
+![Rear view of the 10 inches rack printed in 3D](/insa-rasprack/assets/img/rear_rack.jpg)
+
 ### Table of contents
 * [Bill of materials]({{ '/bom/' | relative_url }})
 * [3D Models]({{ '/3d-models/' | relative_url }})
 * [Printing and assembly]({{ '/printing-assembly/' | relative_url }})
+* [Deployment]({{ '/deployment/' | relative_url }})
 
 ### From an idea to a concrete rack
 
