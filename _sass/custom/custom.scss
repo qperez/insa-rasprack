@@ -1,0 +1,275 @@
+// Thème néo-brutaliste par-dessus just-the-docs.
+// Pour revenir au style d'origine : supprimer ce fichier et assets/fonts/.
+// Les polices (licence OFL) sont servies par le site, sans appel à un tiers.
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/space-grotesk-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-mono-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: "Space Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/space-mono-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+$ink: #111;
+$paper: #f7f5ff;
+$accent: #b8a4ff;
+$pink: #ff6b9d;
+$blue: #74d3ff;
+$green: #88e07b;
+$line: 3px solid $ink;
+$font: "Space Grotesk", system-ui, sans-serif;
+
+@mixin box($offset: 6px) {
+  border: $line;
+  border-radius: 0;
+  box-shadow: $offset $offset 0 $ink;
+}
+
+body {
+  font-family: $font;
+  color: $ink;
+  background: $paper;
+}
+
+code, pre, kbd { font-family: "Space Mono", monospace; }
+
+// Titres
+.main-content {
+  h1, h2, h3, h4 {
+    color: $ink;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    display: inline-block;
+    padding: 0.25rem 0.9rem;
+    background: $accent;
+    text-transform: uppercase;
+    @include box;
+  }
+
+  h2 {
+    padding-bottom: 0.25rem;
+    border-bottom: 6px solid $ink;
+  }
+
+  h3 {
+    display: inline-block;
+    padding: 0 0.4rem;
+    background: $blue;
+    border: $line;
+  }
+
+  .anchor-heading svg { color: $ink; }
+}
+
+// Liens
+.main-content a:not(.anchor-heading),
+.site-footer a {
+  color: $ink;
+  font-weight: 700;
+  background-image: none;
+  text-decoration: underline 3px $pink;
+  text-underline-offset: 3px;
+
+  &:hover {
+    background: $pink;
+    background-image: none;
+  }
+}
+
+// Barre latérale
+.side-bar { background: $accent; }
+
+@include mq(md) {
+  .side-bar { border-right: $line; }
+  .main-header {
+    background: $paper;
+    border-bottom: $line;
+  }
+}
+
+.site-header { border-bottom: $line; }
+.site-title { font-weight: 700; text-transform: uppercase; }
+.site-button, .site-nav, .nav-list-link, .nav-list-expander { color: $ink; }
+
+.nav-list .nav-list-item .nav-list-link {
+  margin: 0 0.75rem 0.5rem;
+  border: 3px solid transparent;
+  font-weight: 700;
+  background-image: none;
+
+  &:hover {
+    border-color: $ink;
+    background: $blue;
+  }
+
+  &.active {
+    background: #fff;
+    background-image: none;
+    @include box(4px);
+  }
+}
+
+// Recherche
+.search-input-wrap {
+  height: 100%;
+  box-shadow: none;
+}
+
+.search-input, .search-label { background: #fff; }
+.search-input { font-family: $font; }
+.search-results { @include box; }
+
+// Liens en haut à droite
+.aux-nav .aux-nav-list-item a {
+  color: $ink;
+  font-weight: 700;
+}
+
+// Tableaux
+.main-content .table-wrapper {
+  @include box;
+
+  table { margin: 0; }
+
+  th, td {
+    border-bottom: 2px solid $ink;
+    border-left: 2px solid $ink;
+  }
+
+  th:first-child, td:first-child { border-left: 0; }
+  tr:last-child td { border-bottom: 0; }
+  th { background: $green; font-weight: 700; }
+  tbody tr:nth-of-type(even) td { background: #eeeaff; }
+}
+
+// Images
+.main-content img { @include box; }
+
+// Code
+.main-content {
+  div.highlighter-rouge,
+  figure.highlight {
+    background: #fff;
+    @include box;
+  }
+
+  div.highlighter-rouge pre.highlight {
+    border: 0;
+    box-shadow: none;
+  }
+
+  code.language-plaintext {
+    background: #fff;
+    border: 2px solid $ink;
+    border-radius: 0;
+  }
+}
+
+hr { height: 6px; background: $ink; }
+
+#back-to-top { color: $ink; }
+
+// Retouches : pas d'espace entre les cellules, icône du menu mobile en noir
+.main-content .table-wrapper table { border-collapse: collapse; }
+.site-header .site-button svg { color: $ink; }
+
+.site-footer { color: $ink; }
+
+// Accessibilité : focus clavier visible et textes gris assez contrastés
+a, button, input, summary, [tabindex] {
+  &:focus-visible {
+    outline: 3px solid $ink !important;
+    outline-offset: 2px;
+  }
+}
+
+
+.search-input::placeholder,
+.search-result-previews,
+.search-result-rel-url { color: #55535a; }
+
+// Résultats de recherche
+.search-result,
+.search-result-title,
+.search-result-section,
+.search-no-result { color: $ink; }
+
+.search-results-list { margin-bottom: 0; }
+
+.search-results-list .search-results-list-item {
+  border-bottom: 2px solid $ink;
+
+  &:last-child { border-bottom: 0; }
+}
+
+.search-result-doc .search-result-icon,
+.search-input:focus + .search-label .search-icon,
+.search-label .search-icon { color: $ink; }
+
+.search-result-doc.search-result-doc-parent {
+  opacity: 1;
+  font-weight: 700;
+}
+
+.search-result:hover,
+.search-result.active { background-color: $accent; }
+
+.search-result:hover,
+.search-result.active {
+  .search-result-rel-url,
+  .search-result-previews { color: $ink; }
+}
+
+.search-result-previews { border-left: 2px solid $ink; }
+.search-result-highlight { background: $green; }
+
+// Le contour de focus entoure toute la barre de recherche
+.search-input:focus-visible { outline: none !important; }
+.search-input-wrap:focus-within {
+  outline: 3px solid $ink;
+  outline-offset: -3px;
+}

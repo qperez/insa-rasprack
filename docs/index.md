@@ -9,7 +9,7 @@ permalink: /
 
 # INSA Rasprack
 
-### A small and transportable educative rack of machines
+## A small and transportable educative rack of machines
 INSA Rasprack is a small 10-inch rack (5U) 3D printed and designed for teaching Computer Science. 
 It is built using open-source plans and hardware.
 This project was born out of the need to have multiple fully manageable machines, each with their own network, 
